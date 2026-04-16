@@ -1,0 +1,8 @@
+id,nombre,edad,correo,salario,fecha_registro
+1,Juan Perez,25,juan@example.com,15000,2023-01-10
+2,Maria Lopez,,maria@@example.com,20000,2023/02/15
+3,Carlos Ruiz,thirty,carlos@example.com,,15-03-2023
+4,,40,ana@example,18000,2023-04-01
+5,Luis Gomez,29,luis@example.com,not_available,2023-05-20
+6,Sofia Torres,31,sofia@example.com,22000,
+7,Pedro Diaz,27,pedro@example.com,17000,2023-06-30
